@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venus Rising</title>
+<meta name="description" content="A sanctuary for your phone. Curated rituals, ambient wallpapers, and quiet daily invitations.">
+<style>
+  :root {
+    --plum-noir: #3D2530;
+    --ivory-shell: #FBF3EE;
+    --champagne: #D4A574;
+    --peach-silk: #F5DDD2;
+    --mulberry: #6B4A58;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--plum-noir);
+    color: var(--ivory-shell);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 620px; margin: 0 auto; padding: 96px 24px 64px; }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 44px;
+    margin: 0 0 12px;
+    letter-spacing: -0.5px;
+  }
+  .tagline {
+    font-size: 17px;
+    color: var(--peach-silk);
+    margin: 0 0 48px;
+  }
+  .links { display: flex; flex-direction: column; gap: 14px; margin: 0 0 56px; }
+  a.link {
+    display: block;
+    padding: 16px 20px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(212,165,116,0.25);
+    border-radius: 14px;
+    color: var(--ivory-shell);
+    text-decoration: none;
+    font-size: 16px;
+    transition: background 0.15s ease;
+  }
+  a.link:hover { background: rgba(255,255,255,0.1); }
+  a.link span { display: block; font-size: 13px; color: var(--peach-silk); opacity: 0.75; margin-top: 2px; }
+  footer { font-size: 13px; color: var(--peach-silk); opacity: 0.6; }
+  footer a { color: var(--champagne); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>venus rising</h1>
+    <p class="tagline">a sanctuary for your phone.</p>
+
+    <div class="links">
+      <a class="link" href="privacy.html">
+        privacy policy
+        <span>what the app does and doesn't collect</span>
+      </a>
+      <a class="link" href="support.html">
+        support
+        <span>questions, problems, or feedback</span>
+      </a>
+    </div>
+
+    <footer>
+      © <span id="y"></span> Venus Rising ·
+      <a href="mailto:venus.rising.app@gmail.com">venus.rising.app@gmail.com</a>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
